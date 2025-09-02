@@ -7,3 +7,6 @@ Book link: https://ez01.skillport.com/skillportfe/assetSummaryPage.action?asseti
 
 
 ## Chapter 4
+
+
+## Passive Recon
