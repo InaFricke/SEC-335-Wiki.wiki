@@ -1,3 +1,13 @@
 ## SEC-335
 
+### Week 1
+
 [[Assignment 1.2 ‐ Google Remote Desktop Access]]
+
+[[Tech Journal Week 1]]
+
+### Week 2
+
+[[Activity 2.1 ‐ Host Discovery]]
+
+[[Assignment 2.2 - Port Scanning 2]]
