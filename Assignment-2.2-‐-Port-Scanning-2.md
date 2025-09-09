@@ -121,10 +121,20 @@ Turn on file and print sharing
 
 Run a version scan against only the ports exposed above. I am not sure why these are giving different results.
 
-`sudo nmap -p 135, 139, 445, 3389 10.0.17.130`
- 
-`sudo nmap --open -p 1-6000 10.0.17.130`
+`sudo nmap -sV -p 135,139,445,3389 10.0.17.130`
 
-<img width="630" height="483" alt="{0F0655DD-43D1-4592-A29C-13879581EB7C}" src="https://github.com/user-attachments/assets/7614610a-29f5-428c-a131-1d52d2233a3b" />
+<img width="774" height="263" alt="{9156A5CD-63B1-4A68-8684-D82EA66FF2C8}" src="https://github.com/user-attachments/assets/26bc8f72-b5c3-4ec2-9813-80e4ef2f4562" />
 
 #### Deliverable 9 
+
+`sudo nmap -A -o -sV -sC --traceroute -p 135,139,445,3389 10.0.17.130`
+
+<img width="836" height="775" alt="{D5F068B4-035B-4C5E-AA74-65852771B284}" src="https://github.com/user-attachments/assets/4ed1d4fa-0a2e-4d0c-abb3-d87dc91b20f2" />
+
+
+#### Deliverable 10
+
+Nmap: https://github.com/InaFricke/SEC-335-Wiki/wiki/Nmap
+
+
+
