@@ -136,5 +136,7 @@ Run a version scan against only the ports exposed above. I am not sure why these
 
 Nmap: https://github.com/InaFricke/SEC-335-Wiki/wiki/Nmap
 
+#### Deliverable 11
 
+Reflections are inline my journal.
 
