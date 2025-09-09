@@ -16,4 +16,4 @@
 
 ### Week 3
 
-[[Class Activity 3.1 - DNS Enumeration]]
+[[Class Activity 3.1 ‐ DNS Enumeration]]
