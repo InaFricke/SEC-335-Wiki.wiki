@@ -73,3 +73,41 @@ fi
 `/dev/tcp/`
 
 Is a pseudo-device file that represents the TCP network stack within the shell. 
+
+#### Deliverable 4 and 5
+
+<img width="968" height="196" alt="image" src="https://github.com/user-attachments/assets/ec735a93-d3de-4f26-8c5b-182569a64305" />
+
+
+<img width="967" height="178" alt="image" src="https://github.com/user-attachments/assets/76d16ccc-7505-453e-8f0b-a092ee59ed2d" />
+
+This screenshot shows ports 22 and 3389 are open.
+
+You will notice right away that the default nmap scan begins by an ICMP echo request, a SYN to 80 and 443 and an ICMP timestamp request.  It then SYN scans 1000 popular ports.  To see how it behaves against a given port, find one reported to be open (different from the example and observe the TCP FLAGS being invoked by client and server.  The following image shows the server responding with a SYN/ACK (meaning the port is open) similar to the one below.
+
+#### Nmap single port
+
+Restart a new wireshark capture and clear any display filters.  Run the following command:
+
+`sudo nmap 10.0.5.31 -p 3389`
+
+<img width="949" height="102" alt="image" src="https://github.com/user-attachments/assets/cd53df3f-e4b1-4ba1-9aed-f2c3f5ed44fa" />
+
+`nmap 10.0.5.31 -p 3389`
+
+<img width="973" height="235" alt="image" src="https://github.com/user-attachments/assets/f3087c93-3056-4e91-9fb5-9558f5ab7504" />
+
+
+Look for traffic to and from port 3389.  Anything else is part of the default host discovery process.
+
+I see no difference between the two scans.
+
+<img width="633" height="435" alt="image" src="https://github.com/user-attachments/assets/15758dd9-db24-4732-a776-d07c84989a7c" />
+
+### Limiting NMAP's host discovery with -Pn
+
+I am still seeing no difference between sudo vs no sudo vs -Pn flag. 
+
+<img width="936" height="198" alt="image" src="https://github.com/user-attachments/assets/53a0baff-74d7-4268-8cc6-3afbf79f143b" />
+
+
