@@ -1,5 +1,6 @@
 ## Configure Git on Your Kali Machine
 
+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
 
 ```
 git add .
