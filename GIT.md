@@ -1,5 +1,12 @@
 ## Configure Git on Your Kali Machine
 
+
+```
+git add .
+git commit -m "c"
+git push
+```
+
 use the token as your password when prompted 
 
 InaFricke (username)
