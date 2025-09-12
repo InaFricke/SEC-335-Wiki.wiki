@@ -110,4 +110,7 @@ I am still seeing no difference between sudo vs no sudo vs -Pn flag.
 
 <img width="936" height="198" alt="image" src="https://github.com/user-attachments/assets/53a0baff-74d7-4268-8cc6-3afbf79f143b" />
 
+<img width="588" height="224" alt="image" src="https://github.com/user-attachments/assets/0472f784-d915-4cce-8206-b001a720fa3d" />
+
+
 
