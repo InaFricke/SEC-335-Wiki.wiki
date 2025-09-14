@@ -33,4 +33,5 @@ Now, let's try a reverse lookup.  Take a look at the following nslookup command.
                                  
 ### Deliverable 3
 
+<img width="407" height="318" alt="image" src="https://github.com/user-attachments/assets/32b3bb0e-5656-4ec4-90e8-af80387c6f8d" />
 
