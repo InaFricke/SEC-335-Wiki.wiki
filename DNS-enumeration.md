@@ -23,4 +23,25 @@ Dig queries DNS servers directly. Dig comes standard with all the major Linux di
 
 `MX` (or another record type will call those specific records only)
 
+[Linux.com](https://www.linux.com/training-tutorials/check-your-dns-records-dig/)
+
+
+## Reverse DNS lookups 
+
+are utilized to:
+
+* Discover the domain names associated with IP addresses, aiding in mapping the infrastructure of a target domain
+
+* Uncover hostnames that are not easily discoverable through standard DNS enumeration techniques
+
+* Gain insight into an organization’s internal naming schemes and server roles by analyzing naming conventions used in reverse DNS records.
+
+A reverse IP lookup can help identify A records corresponding to an IP address, indicating possible virtual hosts on a web server and potential security weaknesses. 
+
+
+## Zone Transfer Exploitation
+
+The function of zone transfer in DNS is designed to duplicate DNS records across servers. However, if misconfigured, it can be exploited to leak a complete copy of the zone file, revealing all the DNS names and IP addresses hosted by the primary server. Attackers exploit DNS zone transfer vulnerabilities using tools like ‘dig’, ‘nslookup’, and specialized tools like DNSrecon and Fierce, to perform AXFR and IXFR queries, potentially obtaining sensitive DNS data including all domain records and recent changes made to them.
+
+
 
