@@ -111,7 +111,7 @@ zt.txt should have some useful information, see what you can do to parse it in a
 
 ### Deliverable 8
 
-[DNS enumeration]
+[DNS enumeration](https://github.com/InaFricke/SEC-335-Wiki/wiki/DNS-enumeration)
 
 ### Deliverable 9
 [Week 3 code](https://github.com/InaFricke/SEC-335-Wiki/tree/main/week3)
