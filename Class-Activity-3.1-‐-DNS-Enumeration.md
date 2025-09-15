@@ -105,6 +105,8 @@ Some parsing of zt.txt:
 
 `cat zt.txt | awk {'print "\t\t\t"'} | grep -v ";" `
 
+<img width="791" height="312" alt="image" src="https://github.com/user-attachments/assets/ac0615c0-a508-41c4-8460-3e73046db858" />
+
 
 It worked yesterday and will not work today.
 
