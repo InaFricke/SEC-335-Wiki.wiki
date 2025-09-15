@@ -105,9 +105,18 @@ Some parsing of zt.txt:
 
 `cat zt.txt | awk {'print "\t\t\t"'} | grep -v ";" `
 
+
+It worked yesterday and will not work today.
+
+<img width="673" height="245" alt="image" src="https://github.com/user-attachments/assets/89525188-752d-4572-809b-b59965cbb85b" />
+
+
 ### Deliverable 7
 
+
 zt.txt should have some useful information, see what you can do to parse it in a manner that we have a hostname and associated ip address.
+
+`cat zt.txt | grep -v "^;" | grep "\sA\s" | awk '{print "\t\t\t"}' | grep -v ";"`
 
 ### Deliverable 8
 
