@@ -35,3 +35,60 @@ Now, let's try a reverse lookup.  Take a look at the following nslookup command.
 
 <img width="407" height="318" alt="image" src="https://github.com/user-attachments/assets/32b3bb0e-5656-4ec4-90e8-af80387c6f8d" />
 
+### Deliverable 4
+
+Provide a screenshot similar to the one below that shows your directory structure and the source code of your dns resolver.
+
+### Deliverable 5
+
+Use nmap to find your DNS servers.  Figure out how to:
+
+●   skip host discovery
+●   use a grepable output to send results to dns-servers2.txt
+●   only scan for a single tcp port across 10.0.5.0/24
+●   only report "open" ports
+
+- Pn (skips host discovery)
+
+- p (port)
+
+-- open (reports only open ports)
+
+-oG (outputs a grepable format)
+
+/24 scans the whole subnet
+
+`sudo nmap -Pn -p 53 --open -oG dns-servers2.txt 10.0.5.0/24`
+
+<img width="620" height="224" alt="image" src="https://github.com/user-attachments/assets/5d9eb27f-2234-4339-8b71-35c969c2350f" />
+
+# Reverse Lookup with NMAP
+
+### Deliverable 6
+
+The following nmap command will use -sL (list targets) while specifying a dns server. See if you can do some magic with grep and cut or awk to produce output similar to the one below. Provide a screenshot showing your modified nmap run. Note, you may have different hosts listed as our target environment changes and grows over time.
+
+`sudo nmap -sL --dns-servers 10.0.5.22 10.0.5.0/24 | grep "(" | awk '{gsub(/[()]/,"",); print  "("  ")"}'`
+
+<img width="811" height="366" alt="image" src="https://github.com/user-attachments/assets/ceb2fd1a-cad2-4662-b156-2e68428d1ea6" />
+
+### Zone Transfer
+
+Refer to the following site:  [https://digi.ninja/projects/zonetransferme.phpLinks to an external site.](https://digi.ninja/projects/zonetransferme.php). 
+
+This security researcher has kindly set up a weak dns server that allows zone transfer.  We will use the following commands to see what a successful zone transfer looks like.
+
+Find the name servers:
+
+`dig @8.8.8.8 +short NS zonetransfer.me `
+
+<img width="399" height="93" alt="image" src="https://github.com/user-attachments/assets/1b072c3c-71e0-4483-a97a-267c6041d7a7" />
+
+`cat zt.txt | awk {'print "\t\t\t"'} | grep -v ";" `
+
+### Deliverable 7
+
+zt.txt should have some useful information, see what you can do to parse it in a manner that we have a hostname and associated ip address.
+
+
+
