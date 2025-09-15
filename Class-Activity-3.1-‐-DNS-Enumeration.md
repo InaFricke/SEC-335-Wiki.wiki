@@ -1,6 +1,8 @@
-### Class Activity 3.1 - DNS Enumeration
+# Class Activity 3.1 - DNS Enumeration
 
-### Deliverable 1
+## DNS Enumeration Using Bash
+
+DNS can be a treasure trove of information for penetration testers.  Hostnames, naming conventions, hierarchical namespaces and of course IP resolution can focus your attack efforts.  A misconfigured DNS server can also provide a great deal of information.
 
 In lab 2.1 we used a technique to port scan using bash.  With a partner, revise your code to repeat this scan against 10.0.5.0/24, targeting the TCP port associated with DNS.  Pass a network prefix like (10.0.5) and a port (53) and scan from .1 through .254 on the network for DNS.
 
@@ -14,7 +16,15 @@ Provide a screenshot similar to the one below that shows your directory structur
 
 <img width="719" height="719" alt="image" src="https://github.com/user-attachments/assets/247cbf81-cb1d-46f6-b058-8b394d670f27" />
 
-##### DNS Reverse Lookup
+***
+
+## Set up github
+
+
+
+***
+
+## DNS Reverse Lookup
 
 Go ahead and ignore 10.0.5.2 (the firewall if it shows up in your scan) and settle in on the one other DNS server (10.0.5.22) that you've found.  We are going to attempt a zone transfer. This won't work because it is a secured DNS server.
 
@@ -35,18 +45,18 @@ Now, let's try a reverse lookup.  Take a look at the following nslookup command.
 
 <img width="407" height="318" alt="image" src="https://github.com/user-attachments/assets/32b3bb0e-5656-4ec4-90e8-af80387c6f8d" />
 
-### Deliverable 4
+# Deliverable 4 DOOOOOO
 
 Provide a screenshot similar to the one below that shows your directory structure and the source code of your dns resolver.
 
-### Deliverable 5
+## Usoing NMAP
 
 Use nmap to find your DNS servers.  Figure out how to:
 
-●   skip host discovery
-●   use a grepable output to send results to dns-servers2.txt
-●   only scan for a single tcp port across 10.0.5.0/24
-●   only report "open" ports
+*   skip host discovery
+*   use a grepable output to send results to dns-servers2.txt
+*   only scan for a single tcp port across 10.0.5.0/24
+*   only report "open" ports
 
 - Pn (skips host discovery)
 
@@ -60,9 +70,11 @@ Use nmap to find your DNS servers.  Figure out how to:
 
 `sudo nmap -Pn -p 53 --open -oG dns-servers2.txt 10.0.5.0/24`
 
+### Deliverable 5
+
 <img width="620" height="224" alt="image" src="https://github.com/user-attachments/assets/5d9eb27f-2234-4339-8b71-35c969c2350f" />
 
-# Reverse Lookup with NMAP
+## Reverse Lookup with NMAP
 
 ### Deliverable 6
 
@@ -84,11 +96,28 @@ Find the name servers:
 
 <img width="399" height="93" alt="image" src="https://github.com/user-attachments/assets/1b072c3c-71e0-4483-a97a-267c6041d7a7" />
 
+Run zone transfer:
+
+`dig axfr @nsztm1.digi.ninja zonetransfers.me > zt.txt`
+`dig axfr @nsztm2.digi.ninja zonetransfers.me >> zt.txt`
+
+Some parsing of zt.txt:
+
 `cat zt.txt | awk {'print "\t\t\t"'} | grep -v ";" `
 
 ### Deliverable 7
 
 zt.txt should have some useful information, see what you can do to parse it in a manner that we have a hostname and associated ip address.
+
+### Deliverable 8
+
+[DNS enumeration]
+
+### Deliverable 9
+[Week 3 code](https://github.com/InaFricke/SEC-335-Wiki/tree/main/week3)
+
+
+
 
 
 
