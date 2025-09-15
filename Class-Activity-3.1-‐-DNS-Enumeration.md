@@ -20,6 +20,19 @@ Provide a screenshot similar to the one below that shows your directory structur
 
 ## Set up github
 
+```
+
+git config --global user.name "InaFricke"
+git config --global user.email "ina.fricke@mymail.champlain.edu"
+git branch -M main
+git add .
+git commit -m "Initial commit"
+git remote add origin https://github.com/InaFricke/SEC-335-Wiki.git
+git config --global credential.helper store
+git push -u origin main --force
+
+```
+<img width="452" height="186" alt="image" src="https://github.com/user-attachments/assets/15e92c3e-7f47-4eef-bf80-43f92ea76b80" />
 
 
 ***
@@ -45,11 +58,13 @@ Now, let's try a reverse lookup.  Take a look at the following nslookup command.
 
 <img width="407" height="318" alt="image" src="https://github.com/user-attachments/assets/32b3bb0e-5656-4ec4-90e8-af80387c6f8d" />
 
-# Deliverable 4 DOOOOOO
+### Deliverable 4 
 
 Provide a screenshot similar to the one below that shows your directory structure and the source code of your dns resolver.
 
-## Usoing NMAP
+<img width="853" height="553" alt="image" src="https://github.com/user-attachments/assets/66c703cd-b30d-49b5-8b7a-b9debf201c2f" />
+
+## Using NMAP
 
 Use nmap to find your DNS servers.  Figure out how to:
 
