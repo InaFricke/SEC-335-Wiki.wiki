@@ -60,3 +60,8 @@ Run zone transfer:
 
 `dig axfr @nsztm2.digi.ninja zonetransfers.me >> zt.txt`
 
+
+<img width="982" height="451" alt="image" src="https://github.com/user-attachments/assets/0398ade9-7b1a-4489-806d-efa5f3bf2336" />
+
+
+
