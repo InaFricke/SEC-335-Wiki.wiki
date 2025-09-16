@@ -24,3 +24,9 @@
 [[Assignment 3.1 - Powershell and DNS]]
 
 [[Assignment 3.2 - DNS uses TCP and UDP]]
+
+### Week 4
+
+[[Activity 4.1 - Exploiting Cupcake]]
+
+
