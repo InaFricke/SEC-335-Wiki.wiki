@@ -48,3 +48,15 @@ Change your capture so that you are monitoring eth0 using the same port 53 captu
 
 Repeat the zone transfer from zonetransfer.me from Activity 3.1. Provide a screenshot showing the tcp stream of this transfer. (Yes, zone transfers use TCP)
 
+Find the name servers:
+
+`dig @8.8.8.8 +short NS zonetransfer.me `
+
+<img width="399" height="93" alt="image" src="https://github.com/user-attachments/assets/1b072c3c-71e0-4483-a97a-267c6041d7a7" />
+
+Run zone transfer:
+
+`dig axfr @nsztm1.digi.ninja zonetransfers.me > zt.txt`
+
+`dig axfr @nsztm2.digi.ninja zonetransfers.me >> zt.txt`
+
