@@ -41,7 +41,7 @@ This visual demonstrated that UDP is far more efficient than TCP
 
 <img width="806" height="443" alt="image" src="https://github.com/user-attachments/assets/47a47a7a-2cd6-4618-be07-6e652958124e" />
 
-###Deliverable 3. 
+### Deliverable 3. 
 
 Change your capture so that you are monitoring eth0 using the same port 53 capture filter. That is what I have done for the last 2 because I do not have wg0.
 
