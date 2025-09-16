@@ -17,6 +17,27 @@ The line above did not work.
 ` Resolve-DnsName -Name 192.168.3.236 -Server 192.168.4.5 -DnsOnly -ErrorAction Ignore`
 
 
+# Setup
+
+1. `New-Item dns-resolver.ps1`
+
+2. `Invoke-Item "dns-resolver.ps1`
+
+3. `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser`
+
+<img width="529" height="119" alt="image" src="https://github.com/user-attachments/assets/23dcbe41-fcc5-4f22-b89c-ddfd672a3f9f" />
+
+4. `.\dns-resolver.ps1 192.168.3 192.168.4.5`
+
+<img width="435" height="51" alt="image" src="https://github.com/user-attachments/assets/021e01f5-07a4-42b9-8f75-85b29fa76fc2" />
+
+
+
 ### Deliverable 1. 
 
 Provide a screenshot similar to the one below showing the program run against the foster subnet. The simplistic run shown here, just increments the octet in the 192.168.3.0/24 from 1 to 254.
+
+<img width="450" height="52" alt="image" src="https://github.com/user-attachments/assets/ad80f6d1-ac51-46ac-bf42-373661699792" />
+
+### Deliverable 2.
+
