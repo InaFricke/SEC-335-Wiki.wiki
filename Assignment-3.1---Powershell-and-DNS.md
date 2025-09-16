@@ -9,6 +9,13 @@ Extend the one liner by creating a powershell script that takes a network prefix
 
 <img width="621" height="63" alt="image" src="https://github.com/user-attachments/assets/104ad46e-022d-4c07-8dc1-efff8d4675b4" />
 
+The line above did not work. 
+
+
+<img width="955" height="119" alt="image" src="https://github.com/user-attachments/assets/0ce93e07-b1dc-41c7-8a86-d043e3e1ebed" />
+
+` Resolve-DnsName -Name 192.168.3.236 -Server 192.168.4.5 -DnsOnly -ErrorAction Ignore`
+
 
 ### Deliverable 1. 
 
