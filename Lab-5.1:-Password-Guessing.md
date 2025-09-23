@@ -1,0 +1,168 @@
+# Lab 5.1: Password-Guessing
+
+**Scenario**
+
+10.0.5.21 has a listing of bios that can in turn be used in information gathering.  If successful you can gain access to hidden resources and possibly a login or two.
+
+***
+
+Commands Used
+
+```sh
+nslookup 10.0.5.21 10.0.5.22 
+
+nmap --top-ports 100 10.0.5.21
+
+nmap -sV -p 22,80 10.0.5.21
+
+searchsploit 
+```
+***
+
+### NSLookup
+
+Use a specific DNS server to look up a hostname or reverse lookup and IP address.
+
+`nslookup -vc 10.0.5.21 10.0.5.22`
+
+`10.0.5.21` is the target
+
+`10.0.5.22` is the DNS server
+
+`vc` old name for tcp flag
+
+### Password Guessing
+
+Running some quicker tests to try and uncover a few accounts that may be using easy-to-guess passwords may provide a simple initial foothold.  We will come back to other password-cracking techniques later in the exploit stage - as many of them are more beneficial once you have some access to the systems.
+
+1. Went to http://10.0.5.21/ and collected a list of staff names
+
+* Frodo
+* Pippin
+* Bilbo
+
+### Hacking the Shire Staff
+
+#### Wordlists and Dictionaries
+
+The Custom Wordlist Generator(cewl) included in Kali, crawls websites and creates a custom wordlist.  Spend some time reading the man page.  You will need to play with the depth flag to single out a member's biography. Password-guessing tools use wordlists/dictionaries to test combinations of usernames and passwords.
+ 
+[cewl](https://www.kali.org/tools/cewl/)
+ 
+
+1. Use cewl to create a custom wordlist for the shire bio pages of Frodo, Pippin, Bilbo and Samwise from [http://10.0.5.21/biosLinks to an external site.](http://10.0.5.21/bios) .Make sure you crawl the full page as opposed to the shortened version.
+
+In the interest of time, we will be making a small list.  
+To do so:
+
+Pay attention to unique/interesting words
+
+* Proper Nouns
+* Create a separate wordlist for each staff member
+* Create a smaller variant of the original where you've trimmed out words that will not likely be a password. (The, and, is, from….)
+
+-d 1 (it only checks the page I sent it to directly)
+
+-m 3 (minimum of 3 letter words)
+
+-w (write the collected words into a file)
+
+```sh
+
+cewl -w frodowords.txt -m 3 -d 1 http://10.0.5.21/bios/frodo/
+
+cewl -w bilbowords.txt -m 3 -d 1 http://10.0.5.21/bios/bilbo/
+
+cewl -w samwisewords.txt -m 3 -d 1 http://10.0.5.21/bios/samwise/
+
+cewl -w pippinwords.txt -m 3 -d 1 http://10.0.5.21/bios/pippin/
+```
+
+Filter for:
+
+- Location Names
+
+- Capital letters
+
+`grep -v -E '^[a-z]+$' frodowords1.txt > frodo_filtered.txt`
+
+#### Frodo
+
+* Buckland
+* Brandywine
+* Hobbiton
+* Brandybuck
+* Baggins
+
+#### Bilbo
+
+* Bungo
+* Belladonna
+* Hobbit
+* Shire
+
+#### Pippin
+
+* Gondor
+* Paladin 
+* Pelennor
+* Eglantine
+
+#### Sam
+
+* Rose
+* Bagshot
+* Hamfast 
+* Bell 
+
+### rsmangler
+
+rsmangler is a tool that takes wordlists and "mangles" them by adding, leet speak, numbers, years, mix case, special characters and various other flags.
+
+[manual](https://github.com/digininja/RSMangler)
+
+* 9-12 characters (use min/max)
+* a list under 1,500 entries
+
+```sh
+rsmangler --max 12 --min 9 --file frodo.txt --output frodo_mangled.txt
+rsmangler --max 12 --min 9 --file sam.txt --output sam_mangled.txt
+rsmangler --max 12 --min 9 --file pippin.txt --output pippin_mangled.txt 
+rsmangler --max 12 --min 9 --file bilbo.txt --output bilbo_mangled.txt
+wc -l *_mangled.txt
+```
+<img width="260" height="130" alt="image" src="https://github.com/user-attachments/assets/b93ee4dd-3248-469c-b66a-f9e49b7299eb" />
+
+### Password Guessing
+
+##### Target Server: 10.0.5.21
+
+Using what you have during the reconnaissance modules, run a scan to determine any listening tcp services to include the service versions. Provide a screenshot of both your command and results.
+
+`nmap --top-ports 100 10.0.5.21`
+
+<img width="632" height="217" alt="image" src="https://github.com/user-attachments/assets/fc809573-f3af-4a6c-8363-b2cb6a5cb53c" />
+
+`nmap -sV -p 22,80 10.0.5.21`
+
+```sh 
+PORT   STATE SERVICE VERSION
+22/tcp open  ssh     OpenSSH 8.0 (protocol 2.0)
+80/tcp open  http    Apache httpd 2.4.37 ((rocky))
+```
+
+
+
+
+
+
+
+
+
+
+
+### Deliverable 1. Provide a screenshot that shows the lookup and reported hostname.
+
+<img width="379" height="77" alt="image" src="https://github.com/user-attachments/assets/016f4cd1-e838-44da-86e2-4cd315485deb" />
+
+### Deliverable 2. Using what you have during the reconnaissance modules, run a scan to determine any listening tcp services to include the service versions. Provide a screenshot of both your command and results.
