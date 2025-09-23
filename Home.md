@@ -31,4 +31,6 @@
 
 [[Activity 4.1 - Exploiting Cupcake]]
 
+### Week 5
 
+[[Lab 5.1: Password-Guessing]]
