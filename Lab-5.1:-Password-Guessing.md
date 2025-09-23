@@ -151,10 +151,58 @@ PORT   STATE SERVICE VERSION
 80/tcp open  http    Apache httpd 2.4.37 ((rocky))
 ```
 
+### dirb command
+
+`dirb http://10.0.5.21 -r `
+
+- r (turns of recusion)
+
+<img width="422" height="258" alt="image" src="https://github.com/user-attachments/assets/f3497416-e536-4783-9f61-0eb16d27aa0e" />
+
+<img width="613" height="415" alt="image" src="https://github.com/user-attachments/assets/583d4028-696d-49dd-8857-1cb701bf8160" />
 
 
+### Cracking the http password
 
+The usernames for our http password protected case will be just the first names for our characters. Such as samwise, pippen, bilbo and frodo.
 
+Start with one of the group member's output lists from rsmangler to try and guess passwords on the target server.  
+
+hydra will give you a false positive if you fail to terminate the protected directory with a /  Make sure to test positives with a browser navigating to the the actual site.
+
+-l (one user)
+-P (list of passwords)
+
+```sh
+hydra -l samwise -P sam_mangled.txt "http-get://10.0.5.21/admin/"
+hydra -l bilbo -P bilbo_mangled.txt "http-get://10.0.5.21/admin/"
+hydra -l pippin -P pippin_mangled.txt "http-get://10.0.5.21/admin/"  
+hydra -l frodo -P frodo_mangled.txt "http-get://10.0.5.21/admin/"
+```
+
+<img width="944" height="230" alt="image" src="https://github.com/user-attachments/assets/79686623-ed24-449f-be9d-a073325572cf" />
+
+<img width="574" height="335" alt="image" src="https://github.com/user-attachments/assets/687ebccb-57a6-40e3-9dc4-992bdb18f9ce" />
+
+### Backtrack attempts on Bilbo
+
+#### Bilbo
+
+* Bungo
+* Belladonna
+* Hobbit
+* Shire
+
+Rivendell
+
+* Took
+* Sting
+* Hobbiton
+* Hill
+
+Pippin 
+
+AdminPippin
 
 
 
@@ -166,3 +214,30 @@ PORT   STATE SERVICE VERSION
 <img width="379" height="77" alt="image" src="https://github.com/user-attachments/assets/016f4cd1-e838-44da-86e2-4cd315485deb" />
 
 ### Deliverable 2. Using what you have during the reconnaissance modules, run a scan to determine any listening tcp services to include the service versions. Provide a screenshot of both your command and results.
+
+`nmap --top-ports 100 10.0.5.21`
+
+<img width="632" height="217" alt="image" src="https://github.com/user-attachments/assets/fc809573-f3af-4a6c-8363-b2cb6a5cb53c" />
+
+`nmap -sV -p 22,80 10.0.5.21`
+
+```sh 
+PORT   STATE SERVICE VERSION
+22/tcp open  ssh     OpenSSH 8.0 (protocol 2.0)
+80/tcp open  http    Apache httpd 2.4.37 ((rocky))
+```
+
+### Deliverable 3. Let's see if we can get a little more information on your website such as hidden directories. Research the dirb command and run it against the webserver.  Turn off recursion.   Provide a screenshot of anything secret you've found.
+
+<img width="441" height="604" alt="image" src="https://github.com/user-attachments/assets/b883100d-79d5-47b4-84d4-657c5fc2438c" />
+
+### Deliverable 4. Provide a screenshot that displays a prompt when attempting to access a protected directory.
+
+<img width="613" height="415" alt="image" src="https://github.com/user-attachments/assets/4dbd6134-1bf2-4bee-bcdb-0333e55f04f8" />
+
+### Deliverable 5. For at least 3 shire staff, bypass authentication on the protected directory using the tool of your choice. Provide screenshot(s) showing the tool execution and the guessed password. (Make sure you validate all of these work)
+
+<img width="559" height="269" alt="image" src="https://github.com/user-attachments/assets/c8102321-eac0-4d33-86b7-2540783f0853" />
+
+<img width="944" height="242" alt="image" src="https://github.com/user-attachments/assets/0df51fd4-4bac-41d9-af16-cff828b79d4f" />
+
