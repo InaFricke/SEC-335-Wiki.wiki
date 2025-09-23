@@ -8,6 +8,8 @@
 
 [[Tech Journal Week 1]]
 
+[[ Activity 1.2 Passive Recon Group Activity ]]
+
 ### Week 2
 
 [[Activity 2.1 ‐ Host Discovery]]
