@@ -211,6 +211,10 @@ Pippin
 
 3. login: bilbo.baggins   password: Frodo2013
 
+4. Exit and repeat with 3 others
+
+
+
 
 ### Deliverable 1. Provide a screenshot that shows the lookup and reported hostname.
 
@@ -242,14 +246,55 @@ PORT   STATE SERVICE VERSION
 
 <img width="559" height="269" alt="image" src="https://github.com/user-attachments/assets/c8102321-eac0-4d33-86b7-2540783f0853" />
 
+### Frodo
+
 <img width="944" height="242" alt="image" src="https://github.com/user-attachments/assets/0df51fd4-4bac-41d9-af16-cff828b79d4f" />
+
+### Sam
+
+<img width="842" height="205" alt="image" src="https://github.com/user-attachments/assets/e567dc30-f27f-4e13-ba21-c50de650eb77" />
+
+### Bilbo
+
+<img width="856" height="211" alt="image" src="https://github.com/user-attachments/assets/4cc57a24-e428-4b27-83d5-e42e9ce45a39" />
+
 
 ### Deliverable 6. Submit screenshots of your tool of choice reporting successful ssh password guesses of at least 3 member's linux accounts.
 
-##### Bilbo
+### Bilbo
 
 <img width="632" height="268" alt="image" src="https://github.com/user-attachments/assets/0b97bd7e-b57a-4f4a-9a71-b6faf7cbb222" />
 
 <img width="846" height="301" alt="image" src="https://github.com/user-attachments/assets/ed7e0115-23af-4d20-ae98-630e80b28dc4" />
 
-##### Frodo
+### Frodo
+
+<img width="852" height="302" alt="image" src="https://github.com/user-attachments/assets/0a6b35ba-759f-437f-a2a4-3ae1316ed192" />
+<img width="635" height="201" alt="image" src="https://github.com/user-attachments/assets/298b9c3c-b01c-4422-9bfa-18cb4f1a6159" />
+
+### Pippin
+
+<img width="858" height="304" alt="image" src="https://github.com/user-attachments/assets/9324b12b-32b1-4be8-8d90-74dd34a8ba8a" />
+<img width="633" height="225" alt="image" src="https://github.com/user-attachments/assets/25fdc486-6c8b-4091-ac46-2fd9d845c6f4" />
+
+### Deliverable 8. Reflection. This is a good time to reflect on your own passwords. Answer the following and provide a link (if your wiki is public, just answer in the submission rather than posting your weaknesses to the internet).  
+
+#### Are your own passwords guessable?
+
+Not the new ones but I have to get better at using different ones and not using pets names.
+
+#### Are they repeated over multiple systems and services?
+
+Old ones yes.
+
+#### Are they included in lists such as rockyou? 
+
+Old ones yes. 
+
+#### How can you improve your password tradecraft?
+
+Use a password manager and use long, random strings.
+
+#### What are you doing right?
+
+I am making them long sentences.
