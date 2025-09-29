@@ -202,11 +202,14 @@ Rivendell
 
 Pippin 
 
-AdminPippin
 
+#### SSH Password Guessing
 
+1. Start the lists over `nano bilbo.txt`
 
+2.  `sudo hydra -l bilbo.baggins -P bilbo_mangled2.txt 10.0.5.21 -t 64 ssh`
 
+3. login: bilbo.baggins   password: Frodo2013
 
 
 ### Deliverable 1. Provide a screenshot that shows the lookup and reported hostname.
@@ -241,3 +244,12 @@ PORT   STATE SERVICE VERSION
 
 <img width="944" height="242" alt="image" src="https://github.com/user-attachments/assets/0df51fd4-4bac-41d9-af16-cff828b79d4f" />
 
+### Deliverable 6. Submit screenshots of your tool of choice reporting successful ssh password guesses of at least 3 member's linux accounts.
+
+##### Bilbo
+
+<img width="632" height="268" alt="image" src="https://github.com/user-attachments/assets/0b97bd7e-b57a-4f4a-9a71-b6faf7cbb222" />
+
+<img width="846" height="301" alt="image" src="https://github.com/user-attachments/assets/ed7e0115-23af-4d20-ae98-630e80b28dc4" />
+
+##### Frodo
