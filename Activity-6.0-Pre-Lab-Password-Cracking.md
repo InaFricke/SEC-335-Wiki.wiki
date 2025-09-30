@@ -10,4 +10,6 @@ Password of interest: ONETHICKTIGER
 
 `echo -n 'ONETHICKTIGER' | sha256 `
 
-<img width="572" height="145" alt="image" src="https://github.com/user-attachments/assets/707a2ab1-954c-4639-93ef-929126545f91" />
+<img width="555" height="128" alt="image" src="https://github.com/user-attachments/assets/4678d5dd-31da-4490-b7d2-b1912f04b9bf" />
+
+It is easy to find unsalted password hashes.
