@@ -24,7 +24,7 @@ Outdoor Gear Exchange
 
 <img width="158" height="433" alt="image" src="https://github.com/user-attachments/assets/7b54c0ed-729d-4c43-ae45-c811cb1bb566" />
 
-#### Hosts Identified (deliverable 3)
+### Hosts Identified (deliverable 3)
 
 ```
 [*] Hosts found: 61                                                                                                                                                                                 
