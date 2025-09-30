@@ -38,3 +38,5 @@
 ### Week 6
 
 [[Activity 6.0 Pre-Lab Password Cracking]]
+
+[[Activity 6.1 Password Cracking - Linux]]
