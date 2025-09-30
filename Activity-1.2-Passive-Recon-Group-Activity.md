@@ -16,11 +16,15 @@ Website: Gearx.com
 
 `theHarvester -d gearx -b all`
 
-#### IPs found
+### Target Selected (deliverable 1)
+
+Outdoor Gear Exchange
+
+### Networks Identified (deliverable 2)
 
 <img width="158" height="433" alt="image" src="https://github.com/user-attachments/assets/7b54c0ed-729d-4c43-ae45-c811cb1bb566" />
 
-#### Hosts found
+#### Hosts Identified (deliverable 3)
 
 ```
 [*] Hosts found: 61                                                                                                                                                                                 
@@ -85,4 +89,5 @@ staff.gearx.com
 staff.gearx.com:ghs.google.com                                                                                      
 staff.gearx.com:ghs.google.com.                                                                                     
 staff.gearx.com:ghs.googlehosted.com                                                                                
-staff.gearx.com:ghs.googlehosted.com.  ```
+staff.gearx.com:ghs.googlehosted.com.  
+```
