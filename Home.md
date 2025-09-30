@@ -35,4 +35,6 @@
 
 [[Lab 5.1: Password-Guessing]]
 
-Sams kids
+### Week 6
+
+[[Activity 6.0 Pre-Lab Password Cracking]]
