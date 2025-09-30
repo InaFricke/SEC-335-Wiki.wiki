@@ -28,8 +28,8 @@ Seclists: https://www.kali.org/tools/seclists/
 
 <img width="281" height="65" alt="image" src="https://github.com/user-attachments/assets/fcc96ac4-0b51-4522-bd7f-1bc98c659347" />
 
-7. 
-
+7. Use unshadow utility to create a file usable by John the Ripper(JtR)
+`unshadow etc_passwd.txt etc_shadow.txt > cracklist.txt`
 
 
 ***
@@ -55,6 +55,7 @@ The server is using $6 = SHA-512
 
 ### Deliverable 3. Examine user Galadriel's shadow entry.
 
+`galadriel:$6$rounds=1000$poPWvLT/CfA/sxS/$lHbu1oMqRV2aM18fkFPbJw25U2.POqhonSmaUpbzPIPVKl2IxS86Qq8q9v3fYu5Y6qlWwbmqekbL3g1vtPmlQ/:19143:0:99999:7:::`
 
 What is the salt?
 
@@ -62,4 +63,7 @@ What is the salt?
 
 What is the hashed salt+password?
 
-`lHbu1oMqRV2aM18fkFPbJw25U2.POqhonSmaUpbzPIPVKl2IxS86Qq8q9v3fYu5Y6qlWwbmqe`
+`lHbu1oMqRV2aM18fkFPbJw25U2.POqhonSmaUpbzPIPVKl2IxS86Qq8q9v3fYu5Y6qlWwbmqekbL3g1vtPmlQ/`
+
+### Deliverable 4. Figure out how to use the unshadow utility to create a file usable by John the Ripper(JtR) and then crack the unshadowed files hashes using JtR. Provide a screenshot showing your results. 
+
