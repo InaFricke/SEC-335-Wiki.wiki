@@ -68,9 +68,22 @@ with open('etc_shadow.txt') as f:
 
 1. Remove usernames `cat etc_shadow.txt | cut -d: -f2 > hashes.txt`
 
-2. Run `hashcat -m 1800 -a 0 -o cracked.txt hashes.txt /usr/share/wordlists/rockyou.txt --force`
+2. Run `hashcat -m 1800 -a 0 -o crackedcat.txt hashes.txt /usr/share/wordlists/rockyou.txt`
+
+**getting issue**
+
+<img width="698" height="142" alt="image" src="https://github.com/user-attachments/assets/205f4d0f-6fba-49e0-bad6-51b7373a5154" />
 
 
+***
+
+#### Troubleshooting
+
+1. `sudo apt install pocl-opencl-icd`
+
+2. Reboot
+
+3. Failed Hashcat requires OpenCL/GPU which isn't available in your VM
 
 
 ***
@@ -109,6 +122,8 @@ What is the hashed salt+password?
 ### Deliverable 4. Figure out how to use the unshadow utility to create a file usable by John the Ripper(JtR) and then crack the unshadowed files hashes using JtR. Provide a screenshot showing your results. 
 
 <img width="838" height="285" alt="image" src="https://github.com/user-attachments/assets/23f3bd32-d1e8-4508-af6e-6f53708e9a7b" />
+<img width="808" height="365" alt="image" src="https://github.com/user-attachments/assets/0c293b9c-1ee9-44e2-bead-abc370af00da" />
+
 
 ### Deliverable 5. Let's see if you can reverse engineer the shadow file using python. The grayed out area has the plaintext password for gandalf. In the clear text part, you can see the rounds and the salt. Provide a screenshot similar to the one below. Use Boromir or Galadriel's shadow entry.
 
