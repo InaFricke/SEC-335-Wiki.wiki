@@ -33,6 +33,44 @@ Seclists: https://www.kali.org/tools/seclists/
 
 <img width="855" height="154" alt="image" src="https://github.com/user-attachments/assets/dbfe9840-77df-4c17-9baa-4b19fa941ad3" />
 
+8. Extract the rockyou
+
+`sudo gunzip /usr/share/wordlists/rockyou.txt.gz`
+
+9. Password is gandalfrockyou   (gandalf.grey) 
+
+`john --wordlist=/usr/share/wordlists/rockyou.txt cracklist.txt       `
+ 
+<img width="838" height="285" alt="image" src="https://github.com/user-attachments/assets/de799b71-7d3f-4d36-a53f-4d344b394f8b" />
+
+10. Reverse engineer the shadow file using Python `python3 reversehash.py`
+
+```sh
+with open('etc_shadow.txt') as f:
+    for line in f:
+        if line.strip():
+            username, hash_field = line.split(':')[:2]
+            parts = hash_field.split('$')
+            
+            print(f"User: {username}")
+            print(f"Rounds: {parts[2].split('=')[1]}")
+            print(f"Salt: {parts[3]}")
+            print(f"Hash: {hash_field}")
+            print("-" * 80)
+```
+
+<img width="1035" height="284" alt="image" src="https://github.com/user-attachments/assets/9844fd90-eb69-4668-8b6b-dafc2b603901" />
+
+
+***
+
+## Using Hashcat
+
+1. Remove usernames `cat etc_shadow.txt | cut -d: -f2 > hashes.txt`
+
+2. Run `hashcat -m 1800 -a 0 -o cracked.txt hashes.txt /usr/share/wordlists/rockyou.txt --force`
+
+
 
 
 ***
@@ -69,4 +107,12 @@ What is the hashed salt+password?
 `lHbu1oMqRV2aM18fkFPbJw25U2.POqhonSmaUpbzPIPVKl2IxS86Qq8q9v3fYu5Y6qlWwbmqekbL3g1vtPmlQ/`
 
 ### Deliverable 4. Figure out how to use the unshadow utility to create a file usable by John the Ripper(JtR) and then crack the unshadowed files hashes using JtR. Provide a screenshot showing your results. 
+
+<img width="838" height="285" alt="image" src="https://github.com/user-attachments/assets/23f3bd32-d1e8-4508-af6e-6f53708e9a7b" />
+
+### Deliverable 5. Let's see if you can reverse engineer the shadow file using python. The grayed out area has the plaintext password for gandalf. In the clear text part, you can see the rounds and the salt. Provide a screenshot similar to the one below. Use Boromir or Galadriel's shadow entry.
+
+<img width="1049" height="290" alt="image" src="https://github.com/user-attachments/assets/5f77c60d-3abc-4dca-89bf-59341ae035e2" />
+
+
 
