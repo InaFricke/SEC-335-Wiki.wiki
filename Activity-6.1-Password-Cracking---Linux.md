@@ -31,6 +31,9 @@ Seclists: https://www.kali.org/tools/seclists/
 7. Use unshadow utility to create a file usable by John the Ripper(JtR)
 `unshadow etc_passwd.txt etc_shadow.txt > cracklist.txt`
 
+<img width="855" height="154" alt="image" src="https://github.com/user-attachments/assets/dbfe9840-77df-4c17-9baa-4b19fa941ad3" />
+
+
 
 ***
 
