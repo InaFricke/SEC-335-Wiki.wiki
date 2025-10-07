@@ -43,6 +43,7 @@
 
 [[Activity 6.1 Password Cracking - Linux]]
 
+[[Password Cracking]]
 ### Week 7
 
 [[Lab 7.1 - Exploiting Pippin]]
