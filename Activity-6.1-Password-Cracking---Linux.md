@@ -85,6 +85,13 @@ with open('etc_shadow.txt') as f:
 
 3. Failed Hashcat requires OpenCL/GPU which isn't available in your VM
 
+4. Added sudo and removed all but one hash 
+
+`sudo hashcat -m 1800 -a 0 -o cracked.txt ghash.txt /usr/share/wordlists/rockyou.txt --force `
+
+<img width="952" height="104" alt="image" src="https://github.com/user-attachments/assets/a35a585b-e45c-411a-b224-6c9226f5a79a" />
+
+
 
 ***
 
@@ -129,5 +136,7 @@ What is the hashed salt+password?
 
 <img width="1049" height="290" alt="image" src="https://github.com/user-attachments/assets/5f77c60d-3abc-4dca-89bf-59341ae035e2" />
 
+### Deliverable 6. Crack at least one of the hashes using hashcat and show the result in a screenshot similar to the one below:
 
+<img width="952" height="104" alt="image" src="https://github.com/user-attachments/assets/f9e915dc-0ed8-4a93-ba61-9ec3baf26dfd" />
 
