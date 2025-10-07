@@ -40,3 +40,9 @@
 [[Activity 6.0 Pre-Lab Password Cracking]]
 
 [[Activity 6.1 Password Cracking - Linux]]
+
+### Week 7
+
+[[Lab 7.1 - Exploiting Pippin]]
+
+[[Assignment 7.1 Webshells]]
