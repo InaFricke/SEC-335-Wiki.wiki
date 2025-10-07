@@ -140,3 +140,14 @@ What is the hashed salt+password?
 
 <img width="952" height="104" alt="image" src="https://github.com/user-attachments/assets/f9e915dc-0ed8-4a93-ba61-9ec3baf26dfd" />
 
+### Deliverable 7. Password Vault
+
+[Password Vault](https://github.com/InaFricke/SEC-335-Wiki/wiki/Cracked-Password-Vault)
+
+### Deliverable 8. 
+
+[Password Cracking](https://github.com/InaFricke/SEC-335-Wiki/wiki/Password-Cracking)
+
+### Deliverable 9. As always, reflect on this lab and any challenges or areas you are not clear on. What do you think about password generators and managers now?
+
+I like password managers. I am not sure if it's better to use them or not. I had issues with hashcat and am not entirely sure why it started working. 
