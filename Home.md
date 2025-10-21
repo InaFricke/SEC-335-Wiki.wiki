@@ -49,3 +49,9 @@
 [[Lab 7.1 - Exploiting Pippin]]
 
 [[Assignment 7.1 Webshells]]
+
+### Week 8
+
+[[Class Activity 8.1 - Weevely]]
+
+[[Class Activity 8.2 - Reverse Shells]]
