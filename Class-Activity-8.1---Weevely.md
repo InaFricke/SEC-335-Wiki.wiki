@@ -67,7 +67,10 @@ displays the encoded tcp stream from a weevely dump of /etc/passwd. Make sure to
 
 1. Start Wireshark and filter port 80
 
-2. 
+2. It is encrypted because of weevely
+
+<img width="1377" height="735" alt="image" src="https://github.com/user-attachments/assets/c65dd34e-937c-4440-83f0-d57cbca0e5b9" />
+
 
 
 ***
@@ -80,3 +83,5 @@ displays the encoded tcp stream from a weevely dump of /etc/passwd. Make sure to
 <img width="946" height="574" alt="image" src="https://github.com/user-attachments/assets/2d40b725-399f-4628-b261-c97d6e797344" />
 
 ### Deliverable 3. 
+
+<img width="1377" height="735" alt="image" src="https://github.com/user-attachments/assets/2f066e4e-9d51-40bb-bc35-0cafb177d2a4" />
