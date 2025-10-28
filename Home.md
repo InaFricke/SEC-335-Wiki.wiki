@@ -55,3 +55,9 @@
 [[Class Activity 8.1 - Weevely]]
 
 [[Class Activity 8.2 - Reverse Shells]]
+
+### Week 9
+
+[[Class Activity 9.1 SQLi Review]]
+
+[[Lab 9.2 - Exploiting Gloin]]
