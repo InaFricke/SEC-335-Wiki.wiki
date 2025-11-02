@@ -2,6 +2,9 @@
 
 You were exposed to basic SQL Injection in SEC260 - Web and Application Security.  It is a very common method of exploitation and deserves some consideration and review in this class.
 
+sudo php -S 127.0.0.1:8090 -t .
+
+
 ## Preparation
 
 Mysqld configuration on Kali (it was already installed.
