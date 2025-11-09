@@ -65,3 +65,5 @@
 [[Lab 9.2 - Exploiting Gloin]]
 
 ### Week 10
+
+[[Class Activity 10.1 - Linux - Permission Vulnerabilities]]
