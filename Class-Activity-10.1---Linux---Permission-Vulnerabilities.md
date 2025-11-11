@@ -95,5 +95,37 @@ find /etc -type f -perm -002 2>/dev/null
 
 SUID/SGID are Unix/Linux permissions that allow users to execute files with the file owner’s or group’s privileges, often root. Adversaries exploit misconfigured SUID/SGID binaries to gain elevated access or persistence. The detection rule identifies processes running with root privileges but initiated by non-root users, flagging potential misuse of SUID/SGID permissions.
 
+# Linux Permission Vulnerabilities - Quick Reference
 
+## Understanding SUID
+- SUID bit allows programs to run with the owner's permissions
+- If root owns a SUID file, anyone running it executes as root
+- Displayed as `s` in owner execute position: `-rwsr-xr-x`
+- Octal: Leading `4` indicates SUID (e.g., `4755`)
 
+## Permission Calculation
+- `r` = 4, `w` = 2, `x` = 1, `-` = 0
+- Example: `-rwxrwxr-x` = `0775`
+- Example: `-rwsr-xr-x` = `4755` (SUID bit set)
+
+## SUID Commands
+
+| Task | Command |
+|------|---------|
+| Compile C program | `gcc effective_user.c -o effective_user` |
+| Run as normal user | `./effective_user` |
+| Run with sudo | `sudo ./effective_user` |
+| View permissions (long format) | `ls -l effective_user` |
+| View permissions (octal) | `stat effective_user` |
+| Change owner to root | `sudo chown root effective_user` |
+| Change group to root | `sudo chgrp root effective_user` |
+| Set SUID bit | `sudo chmod u+s effective_user` |
+| Find all SUID files | `find / -perm -4000 -print 2>/dev/null` |
+
+## World Writable Commands
+
+| Task | Command |
+|------|---------|
+| Create world writable file | `sudo chmod o+w /etc/filename.txt` |
+| Find world writable files in /etc | `find /etc -type f -perm -002 2>/dev/null` |
+| Find world writable (exclude /proc, /sys) | `find / -type f -perm /o+w 2>/dev/null | grep -v "^/sys\|^/proc"`|
