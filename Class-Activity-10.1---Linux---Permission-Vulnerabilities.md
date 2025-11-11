@@ -91,5 +91,9 @@ find /etc -type f -perm -002 2>/dev/null
 
 `find / -type f -perm /o+w 2>/dev/null | grep -v "^.*sys.*"`
 
+#### Deliverable 8
+
+SUID/SGID are Unix/Linux permissions that allow users to execute files with the file owner’s or group’s privileges, often root. Adversaries exploit misconfigured SUID/SGID binaries to gain elevated access or persistence. The detection rule identifies processes running with root privileges but initiated by non-root users, flagging potential misuse of SUID/SGID permissions.
+
 
 
