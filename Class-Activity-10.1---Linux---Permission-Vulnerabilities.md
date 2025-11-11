@@ -87,6 +87,9 @@ find /etc -type f -perm -002 2>/dev/null
 `find /etc -type f -perm -002 2>/dev/null`
 
 
+<img width="750" height="158" alt="image" src="https://github.com/user-attachments/assets/97b9f521-3327-450e-9239-a52ab3f8744a" />
+
+`find / -type f -perm /o+w 2>/dev/null | grep -v "^.*sys.*"`
 
 
 
