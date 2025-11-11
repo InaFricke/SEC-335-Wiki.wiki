@@ -16,4 +16,6 @@ It is easy to find unsalted password hashes.
 
 ### Deliverable 2:
 
+<img width="1674" height="184" alt="image" src="https://github.com/user-attachments/assets/3498da17-635b-446b-ba62-da1609fa844b" />
 
+<img width="1632" height="178" alt="image" src="https://github.com/user-attachments/assets/9c8405b9-aaa5-4a72-994f-a0f1b1dd315a" />
