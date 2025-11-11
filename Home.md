@@ -16,6 +16,7 @@
 
 ### Week 2
 
+
 [[Activity 2.1 ‐ Host Discovery]]
 
 [[Assignment 2.1 - Port Scanning 1]]
@@ -67,3 +68,5 @@
 ### Week 10
 
 [[Class Activity 10.1 - Linux - Permission Vulnerabilities]]
+
+[[Lab 10.2 - Exploiting Nancurinir]]
