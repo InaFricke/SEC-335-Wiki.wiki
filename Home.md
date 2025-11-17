@@ -70,3 +70,7 @@
 [[Class Activity 10.1 - Linux - Permission Vulnerabilities]]
 
 [[Lab 10.2 - Exploiting Nancurinir]]
+
+### Week 11
+
+[[Class Activity 11.1 - The Metasploit Framework]]
